@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.vedora-silk-bg {
+  background-color: #fbf7ee;
+  background-image: radial-gradient(circle at 50% 0, #c59b431f, #0000 62%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23B68D40' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cpath d='M48 4 L60 28 L84 48 L60 68 L48 92 L36 68 L12 48 L36 28 Z'/%3E%3Ccircle cx='48' cy='48' r='14'/%3E%3Ccircle cx='48' cy='48' r='4'/%3E%3Cpath d='M48 0 V14 M48 82 V96 M0 48 H14 M82 48 H96'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.vedora-royal-bg {
+  background-color: #3b070e;
+  background-image: radial-gradient(circle at 75% 35%, #c59b432e, #0000 55%),
+    radial-gradient(circle at 15% 80%, #5c0a14b3, #0000 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cg fill='none' stroke='%23E6C77A' stroke-width='0.7' stroke-opacity='0.11'%3E%3Cpath d='M44 6 C52 20 68 36 82 44 C68 52 52 68 44 82 C36 68 20 52 6 44 C20 36 36 20 44 6 Z'/%3E%3Ccircle cx='44' cy='44' r='11'/%3E%3Cpath d='M0 0 L16 16 M88 0 L72 16 M0 88 L16 72 M88 88 L72 72'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.vedora-sandstone-bg {
+  background-color: #f3ead8;
+  background-image: radial-gradient(circle at 50% 25%, #ffffff73, #0000 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%239A742B' stroke-width='0.6' stroke-opacity='0.10'%3E%3Cpath d='M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
